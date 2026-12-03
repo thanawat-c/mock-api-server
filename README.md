@@ -1,43 +1,41 @@
-# 🚀 Mock API Generator Server
+# Mock API Generator Server
 
 <p align="center">
-  <strong>High-Performance Dynamic RESTful Mock API Engine & Visual Schema Studio</strong><br />
-  <em>Accelerate Frontend & Mobile engineering sprints by eliminating backend dependencies and simulating real-world network edge cases.</em>
+  <strong>Dynamic RESTful Mock API Engine &amp; Visual Schema Studio</strong><br />
+  <em>Accelerate Frontend and Mobile engineering workflows by decoupling backend dependencies and simulating real-world network edge cases.</em>
 </p>
 
 <p align="center">
   <a href="https://mock-api-server-drab.vercel.app">
-    <img src="https://img.shields.io/badge/Status-100%25_Live_Production-10b981?style=for-the-badge&logo=vercel&logoColor=white" alt="Production Status" />
+    <img src="https://img.shields.io/badge/Status-Live_Production-10b981?style=flat-square&logo=vercel&logoColor=white" alt="Production Status" />
   </a>
-  <img src="https://img.shields.io/badge/Go-1.22+-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
-  <img src="https://img.shields.io/badge/Gin-Framework-008ECF?style=for-the-badge&logo=gin&logoColor=white" alt="Gin" />
-  <img src="https://img.shields.io/badge/Nuxt-4.x-00DC82?style=for-the-badge&logo=nuxtdotjs&logoColor=white" alt="Nuxt 4" />
-  <img src="https://img.shields.io/badge/Vue-3.5-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue 3" />
-  <img src="https://img.shields.io/badge/PostgreSQL-16_(JSONB)-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/License-MIT-gray?style=for-the-badge" alt="License" />
+  <img src="https://img.shields.io/badge/Go-1.22+-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/Gin-Framework-008ECF?style=flat-square&logo=gin&logoColor=white" alt="Gin" />
+  <img src="https://img.shields.io/badge/Nuxt-4.x-00DC82?style=flat-square&logo=nuxtdotjs&logoColor=white" alt="Nuxt 4" />
+  <img src="https://img.shields.io/badge/Vue-3.5-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue 3" />
+  <img src="https://img.shields.io/badge/PostgreSQL-16_(JSONB)-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/License-MIT-gray?style=flat-square" alt="License" />
 </p>
 
 <p align="center">
-  <a href="https://mock-api-server-drab.vercel.app"><strong>🚀 Live Production Demo</strong></a> •
-  <a href="#1-🎯-ปัญหาที่ระบบนี้เข้ามาแก้-business--engineering-pain-points"><strong>🎯 ปัญหาที่ระบบแก้</strong></a> •
-  <a href="#2-🏗️-สถาปัตยกรรมระบบ-system-architecture"><strong>🏗️ สถาปัตยกรรมระบบ</strong></a> •
-  <a href="#3-🛡️-วิธีรับมือกับเคสยากๆ-ในระบบ-edge-cases--resilience-handled"><strong>🛡️ เคสยากที่ระบบรับมือ</strong></a> •
-  <a href="#-api-usage-guide"><strong>📡 API Guide</strong></a>
+  <a href="#live-production-demo"><strong>Live Production Demo</strong></a> •
+  <a href="#1-ปัญหาที่ระบบแก้ไข-business--engineering-pain-points"><strong>Problem Statement</strong></a> •
+  <a href="#2-สถาปัตยกรรมระบบ-system-architecture"><strong>Architecture</strong></a> •
+  <a href="#3-การจัดการกรณีขอบเขตและความทนทานของระบบ-edge-cases--system-resilience"><strong>Edge Cases &amp; Resilience</strong></a> •
+  <a href="#4-api-usage-guide"><strong>API Guide</strong></a>
 </p>
 
 ---
 
-## 🚀 Live Production Demo
-
-สัมผัสประสบการณ์ใช้งานระบบจริงบน Cloud ได้ทันทีโดยไม่ต้องติดตั้งโปรแกรมในเครื่อง:
+## Live Production Demo
 
 | Resource | Link | Description |
 | :--- | :--- | :--- |
-| 🌐 **Web Studio Dashboard** | [https://mock-api-server-drab.vercel.app](https://mock-api-server-drab.vercel.app) | หน้า Nuxt 4 Web UI สำหรับออกแบบ Schema และจัดการ Endpoints |
-| ⚡ **Live Mock Endpoint** | [https://mock-api-server-drab.vercel.app/mock/users](https://mock-api-server-drab.vercel.app/mock/users) | ตัวอย่าง REST Endpoint จริง รองรับ Pagination, Search, Filtering |
-| 📦 **GitHub Repository** | [github.com/thanawat-c/mock-api-server](https://github.com/thanawat-c/mock-api-server) | ซอร์สโค้ดเต็ม (Go Gin Backend + Nuxt 4 Frontend) |
+| **Web Studio Dashboard** | [https://mock-api-server-drab.vercel.app](https://mock-api-server-drab.vercel.app) | หน้า Nuxt 4 Web UI สำหรับออกแบบ Schema และจัดการ Endpoints |
+| **Live Mock Endpoint** | [https://mock-api-server-drab.vercel.app/mock/users](https://mock-api-server-drab.vercel.app/mock/users) | ตัวอย่าง REST Endpoint ที่รองรับ Pagination, Search และ Filtering |
+| **GitHub Repository** | [github.com/thanawat-c/mock-api-server](https://github.com/thanawat-c/mock-api-server) | ซอร์สโค้ดเต็ม (Go Gin Backend + Nuxt 4 Frontend) |
 
-```
+```text
 1. Create Endpoint           2. Configure Schema               3. Instant REST API
 ┌─────────────────────┐      ┌───────────────────────────┐     ┌───────────────────────────────────┐
 │ Path: /users        │ ───► │ name  : faker.name        │───► │ GET  /mock/users?page=1&limit=10  │
@@ -48,48 +46,46 @@
 
 ---
 
-## 1. 🎯 ปัญหาที่ระบบนี้เข้ามาแก้ (Business & Engineering Pain Points)
+## 1. ปัญหาที่ระบบแก้ไข (Business & Engineering Pain Points)
 
-ในกระบวนการพัฒนาซอฟต์แวร์แบบ Agile หรือ Scrum ทีมพัฒนามักพบกับ **3 คอขวดใหญ่** ที่ทำให้ Release งานไม่ทันกำหนด:
+### 1.1 การรอพึ่งพาระหว่างทีม Frontend/Mobile และ Backend (Development Bottleneck)
+- **ปัญหา:** ทีม Frontend และ Mobile มักไม่สามารถพัฒนาและทดสอบการเชื่อมต่อข้อมูลได้อย่างเต็มรูปแบบจนกว่าทีม Backend จะออกแบบฐานข้อมูลและส่งมอบ API แล้วเสร็จ ส่งผลให้รอบการพัฒนา (Sprint) ล่าช้า
+- **แนวทางแก้ไข:** ช่วยให้ทีมสามารถกำหนด API Contract ร่วมกันและสร้าง **RESTful CRUD Endpoints** พร้อมใช้งานได้ทันทีภายในไม่กี่วินาที ทำให้พัฒนาฝั่ง Client ควบคู่กับ Backend ได้ตั้งแต่วันแรก
 
-### ❌ ปัญหาที่ 1: Frontend & Mobile ถูกบล็อกโดย Backend (Development Bottleneck)
-- **Pain Point:** ทีม Frontend และ Mobile App ไม่สามารถเริ่มพัฒนาหน้าจอหรือเขียน Business Logic ได้จนกว่าทีม Backend จะออกแบบ Database และส่ง API ให้เสร็จก่อน ส่งผลให้งานล่าช้าไปหลายสัปดาห์
-- **วิธีแก้:** ระบบนี้ช่วยให้ทีมสามารถตกลง API Contract กัน แล้วสร้าง **Instant RESTful CRUD Endpoints** ได้ภายใน 30 วินาที ทีม Frontend สามารถเริ่มเขียนโค้ดและทดสอบได้ทันทีในวันแรกของ Sprint
+### 1.2 ข้อจำกัดของข้อมูลจำลองแบบคงที่ (Static Hardcoded Mock Data)
+- **ปัญหา:** การใช้ไฟล์ `.json` แบบคงที่ในฝั่ง Frontend ไม่สามารถจำลองพฤติกรรมของ API จริงได้ เช่น การแบ่งหน้า (Pagination), การค้นหาแบบยืดหยุ่น (Fuzzy Search), การเรียงลำดับ (Sorting) หรือการเปลี่ยนแปลงสถานะข้อมูลผ่าน `POST` / `PUT` / `DELETE`
+- **แนวทางแก้ไข:** พัฒนา **In-Database Dynamic Record Engine** ที่รองรับ RESTful CRUD เต็มรูปแบบ ข้อมูลที่สร้าง แก้ไข และลบจะถูกจัดเก็บจริงในฐานข้อมูลและสามารถคิวรีผ่าน Query Parameters ได้เสมือน Backend จริง
 
-### ❌ ปัญหาที่ 2: ฝันร้ายของการใช้ Hardcoded Mock Data (Unrealistic Testing)
-- **Pain Point:** การเขียน Mock Data แบบ Static ไฟล์ `.json` แปะไว้ในโค้ดหน้าบ้าน ไม่สามารถทดสอบพฤติกรรมจริงได้ เช่น การแบ่งหน้า (Pagination), การค้นหา (Fuzzy Search), การเรียงลำดับ (Sorting), หรือการทดสอบการสร้าง/แก้ไข/ลบข้อมูล (POST/PUT/DELETE)
-- **วิธีแก้:** ระบบมี **In-Database Dynamic Record Engine** ที่รัน RESTful CRUD เต็มรูปแบบ ข้อมูลที่สร้างใหม่จะถูกบันทึกจริง แก้ไขได้จริง และค้นหาได้จริงผ่าน Query Parameters เสมือนมี Backend Server เต็มรูปแบบ
-
-### ❌ ปัญหาที่ 3: ระบบไม่เคยถูกทดสอบกรณีเน็ตช้าหรือเซิร์ฟเวอร์พัง (Production Edge Case Blindness)
-- **Pain Point:** หน้าเว็บและแอปส่วนใหญ่ทำงานได้ดีบนเครื่อง Dev แต่พอขึ้น Production จริงและผู้ใช้เจอเน็ต 3G ช้า หรือ API พ่น HTTP 500 / 401 หน้าจอกลับค้างหรือพัง (Crash) เพราะไม่มีเครื่องมือจำลองสถานการณ์เลวร้าย
-- **วิธีแก้:** มีระบบ **Fault Injection & Latency Simulator** สามารถปรับหน่วงเวลาของเซิร์ฟเวอร์ (Latency Slider 0–3000ms) และบังคับสั่งให้ API พ่น Error 400, 401, 404, 500 ได้ตามต้องการ เพื่อทดสอบ Skeleton Loaders, Spinners, และ Error Boundaries ของแอปให้ทนทาน 100%
+### 1.3 การขาดเครื่องมือจำลองความผิดปกติของเครือข่าย (Edge Case Testing)
+- **ปัญหา:** แอปพลิเคชันจำนวนมากทำงานได้ปกติในสภาพแวดล้อมการพัฒนา แต่เกิดข้อผิดพลาดเมื่อใช้งานจริงภายใต้เครือข่ายที่ล่าช้าหรือเมื่อ API ตอบกลับสถานะผิดพลาด (`401`, `404`, `500`)
+- **แนวทางแก้ไข:** พัฒนาระบบ **Fault Injection & Latency Simulator** ที่สามารถกำหนดความหน่วงเวลาในการตอบกลับ (0–3000 ms) และจำลอง HTTP Error Status Codes ได้ตามต้องการ เพื่อทดสอบ Loading States และ Error Boundaries อย่างเป็นระบบ
 
 ---
 
-## 2. 🏗️ สถาปัตยกรรมระบบ (System Architecture)
+## 2. สถาปัตยกรรมระบบ (System Architecture)
 
-ระบบออกแบบด้วยภาษา **Go (Golang)** สำหรับส่วนประมวลผลความเร็วสูง และ **PostgreSQL JSONB** สำหรับจัดเก็บข้อมูลแบบ Schema-free ไร้ขีดจำกัด:
+ระบบพัฒนาด้วยภาษา **Go** สำหรับการประมวลผลที่มีความหน่วงต่ำ ร่วมกับ **PostgreSQL JSONB** สำหรับจัดเก็บข้อมูลที่มีโครงสร้างยืดหยุ่น (Schema-free):
 
 ```mermaid
 flowchart TD
     subgraph Clients ["Client Consumer Layer"]
-        A[Nuxt 4 Web Studio]
-        B[Frontend App Under Test\nReact / Vue / Next.js]
-        C[Mobile App Under Test\nFlutter / React Native / iOS]
-        D[API Clients / Postman / cURL]
+        A["Nuxt 4 Web Studio"]
+        B["Frontend Application<br/>React / Vue / Next.js"]
+        C["Mobile Application<br/>Flutter / React Native / iOS"]
+        D["API Clients / Postman / cURL"]
     end
 
     subgraph Gateway ["Application Server (Go Gin)"]
-        E[CORS, Logger & Request Extraction]
-        F{Route Dispatcher Engine}
-        G["Management API (/api/v1/*)\nSchema & Workspace CRUD"]
-        H["Dynamic Mock Engine (/mock/*)\nDynamic URL & Record Processor"]
-        I[Latency & Fault Injection Simulator]
-        J[Faker Generator Engine\ngofakeit v6 Integration]
+        E["CORS, Logger & Request Extraction"]
+        F{"Route Dispatcher Engine"}
+        G["Management API (/api/v1/*)<br/>Schema & Workspace CRUD"]
+        H["Dynamic Mock Engine (/mock/*)<br/>Dynamic URL & Record Processor"]
+        I["Latency & Fault Injection Simulator"]
+        J["Faker Generator Engine<br/>gofakeit v6 Integration"]
     end
 
     subgraph Storage ["Database Engine"]
-        K[(PostgreSQL 16\nJSONB Schema-free Storage)]
+        K[("PostgreSQL 16<br/>JSONB Schema-free Storage")]
     end
 
     A -->|Manage Schemas & Endpoints| E
@@ -103,57 +99,54 @@ flowchart TD
     J <-->|Query, Search & Mutate JSONB| K
 ```
 
-### สรุปส่วนประกอบทางเทคนิค (Tech Stack Details)
-| ชั้นการทำงาน | เทคโนโลยีที่ใช้ | เหตุผลและบทบาททางวิศวกรรม |
-|---|---|---|
-| **Backend Core** | **Go 1.22+ & Gin Framework** | ประสิทธิภาพสูง การตอบสนองระดับ Microsecond กินแรมน้อย และจัดการ Concurrency ดีเยี่ยม |
-| **Data Engine** | **gofakeit v6** | สุ่มข้อมูลจำลองสมจริงกว่า 20 หมวดหมู่ (Personal, Commerce, Address, UUID, Avatars) |
-| **Storage Layer** | **PostgreSQL 16 (JSONB)** | จัดเก็บ Record ในรูปแบบ JSONB ยืดหยุ่น ไร้ข้อจำกัดเรื่อง Schema และไม่ต้องรัน Migration |
-| **Frontend Studio** | **Nuxt 4 / Vue 3.5** | เว็บสตูดิโอดีไซน์โมเดิร์น โหลดเร็วด้วย SSR/SPA สถาปัตยกรรม Component-driven |
-| **UI & Styling** | **TailwindCSS & Element Plus** | หน้าจอใช้งานง่าย พร้อม Built-in Test Console สไตล์ Postman ในเบราว์เซอร์ |
+### รายละเอียดเทคโนโลยี (Tech Stack)
+| Layer | เทคโนโลยี | บทบาทและเหตุผลทางวิศวกรรม |
+| :--- | :--- | :--- |
+| **Backend Core** | **Go 1.22+ & Gin Framework** | ประมวลผลด้วย Latency ต่ำ ใช้หน่วยความจำน้อย และรองรับ Concurrency สูง |
+| **Data Generator** | **gofakeit v6** | สังเคราะห์ข้อมูลจำลองกว่า 20 หมวดหมู่ (Personal, Commerce, Address, UUID, Avatars) |
+| **Storage Layer** | **PostgreSQL 16 (JSONB)** | จัดเก็บ Record ในรูปแบบ JSONB ยืดหยุ่นตาม Schema โดยไม่ต้องทำ DDL Migration |
+| **Frontend Studio** | **Nuxt 4 / Vue 3.5** | Web Studio สถาปัตยกรรม Component-driven รองรับ SSR/SPA |
+| **UI Framework** | **TailwindCSS & Element Plus** | หน้าจอจัดการ Schema พร้อม Test Console ในตัวสำหรับทดสอบ Request ผ่านเบราว์เซอร์ |
 
 ---
 
-## 3. 🛡️ วิธีรับมือกับเคสยากๆ ในระบบ (Edge Cases & Resilience Handled)
+## 3. การจัดการกรณีขอบเขตและความทนทานของระบบ (Edge Cases & System Resilience)
 
-### 1. การรองรับ Dynamic Schema เปลี่ยนแปลงได้อิสระโดยไม่ต้องแก้ Database (Zero DDL Migrations)
-- **ปัญหา:** หากใช้ตารางฐานข้อมูลทั่วไป ทุกครั้งที่ผู้ใช้เพิ่มหรือลบคอลัมน์ในหน้าเว็บ จะต้องส่งคำสั่ง `ALTER TABLE` ไปแก้ฐานข้อมูล ซึ่งเสี่ยงทำให้ระบบค้างหรือเกิด Deadlock
-- **วิธีรับมือ:** ระบบออกแบบโดยใช้ **PostgreSQL JSONB** ร่วมกับ GORM ทำให้โครงสร้างข้อมูลของแต่ละ Endpoint สามารถยืดหยุ่นได้ 100% ผู้ใช้สามารถเพิ่มฟิลด์ประเภทใหม่ได้ทันทีโดยไม่ต้องรัน Migration และยังคงสามารถคิวรีค้นหาข้อมูลภายใน JSON ได้รวดเร็ว
+### 3.1 การรองรับ Dynamic Schema โดยไม่ต้องทำ Database Migration (Zero DDL)
+- **ปัญหา:** ในฐานข้อมูลเชิงสัมพันธ์ทั่วไป การเพิ่มหรือลบคอลัมน์ต้องอาศัยคำสั่ง `ALTER TABLE` ซึ่งเสี่ยงต่อการล็อกตารางและเพิ่มความซับซ้อนในการดูแลรักษา
+- **แนวทางแก้ไข:** ใช้ **PostgreSQL JSONB** ร่วมกับ GORM ทำให้โครงสร้างฟิลด์ของแต่ละ Endpoint เปลี่ยนแปลงได้อย่างอิสระโดยไม่ต้องรัน Migration และยังคงรองรับการคิวรีได้อย่างมีประสิทธิภาพ
 
-### 2. การค้นหาข้อมูลแบบยืดหยุ่นข้ามทุกคีย์ (Fuzzy Full-Text Search on Unstructured Data)
-- **ปัญหา:** เมื่อข้อมูลถูกเก็บเป็น JSON ที่โครงสร้างไม่แน่นอน การทำระบบค้นหา (Search Query) มักทำได้ยากเพราะไม่รู้ล่วงหน้าว่าผู้ใช้จะค้นหาจากฟิลด์ไหน
-- **วิธีรับมือ:** เขียน Search Engine ในภาษา Go ให้แตกข้อมูลใน JSONB ออกมาทำการ **Fuzzy Substring Matching แบบ Case-insensitive** ข้ามทุก Key และ Nested Objects ทำให้คำสั่ง `?search=alex` สามารถค้นหาเจอได้ไม่ว่าจะอยู่ในฟิลด์ name, email หรือ description
+### 3.2 การค้นหาข้อมูลข้ามคีย์บนข้อมูลกึ่งมีโครงสร้าง (Fuzzy Full-Text Search)
+- **ปัญหา:** ข้อมูลในรูปแบบ JSON ที่มีโครงสร้างแตกต่างกันในแต่ละ Endpoint ทำให้ไม่สามารถกำหนดคอลัมน์เป้าหมายสำหรับการค้นหาล่วงหน้าได้
+- **แนวทางแก้ไข:** พัฒนาฟังก์ชันค้นหาในภาษา Go เพื่อทำ **Case-insensitive Substring Matching** ข้ามทุก Key และ Nested Objects ทำให้พารามิเตอร์ `?search=...` ค้นหาได้ครอบคลุมทุกฟิลด์
 
-### 3. การแทรก Error และจำลอง Latency โดยไม่กระทบ Service อื่น (Fault Injection Isolation)
-- **ปัญหา:** การทดสอบ Error ในระบบทั่วไปมักต้องไปปิดเซิร์ฟเวอร์หรือแก้โค้ดชั่วคราว ซึ่งทำให้เพื่อนร่วมทีมคนอื่นใช้งานไม่ได้
-- **วิธีรับมือ:** ระบบรองรับ **Per-Request Fault Injection**:
-  - ส่ง Query Param: `?mock_status=500` หรือ `?mock_status=401`
-  - ส่ง HTTP Header: `x-mock-status: 404`
-  - ทำให้ Developer แต่ละคนสามารถทดสอบเคสเซิร์ฟเวอร์พังเฉพาะ Request ของตัวเองได้ทันที โดยไม่รบกวนคนอื่นในทีม
+### 3.3 การแยกส่วนการจำลองข้อผิดพลาดระดับคำขอ (Per-Request Fault Injection)
+- **ปัญหา:** การจำลองข้อผิดพลาดโดยแก้ไขโค้ดหรือปิดบริการส่วนกลางจะส่งผลกระทบต่อนักพัฒนาคนอื่นที่ใช้สภาพแวดล้อมเดียวกัน
+- **แนวทางแก้ไข:** รองรับการระบุสถานะจำลองแยกตามแต่ละ Request ผ่าน Query Parameter (`?mock_status=500`) หรือ HTTP Header (`x-mock-status: 404`) ทำให้แต่ละคนทดสอบ Error Handling ได้โดยไม่กระทบผู้อื่นในทีม
 
-### 4. การป้องกันข้อมูลพังจากการยิงทดสอบแบบทำลายล้าง (1-Click Data Reset & Isolation)
-- **ปัญหา:** เวลาทีม QA หรือ Automated Test ยิงคำสั่ง `DELETE /mock/users/1` หรือ `PUT` ข้อมูลเดิมจะหายไป ทำให้รอบต่อไปทดสอบไม่ได้
-- **วิธีรับมือ:** ระบบมีฟังก์ชัน **Instant Reset Seed Data** ที่สามารถกดปุ่มเดียวเพื่อสร้างข้อมูลสุ่มชุดใหม่ตาม Schema เดิมกลับคืนมาได้ทันทีใน 0.1 วินาที พร้อมระบบ Import/Export ไฟล์ JSON เพื่อนำชุดข้อมูลจำลองไปแชร์ต่อในทีม
+### 3.4 การรีเซ็ตข้อมูลทดสอบอย่างรวดเร็ว (1-Click Data Reset & Isolation)
+- **ปัญหา:** การทดสอบคำสั่งที่มีผลต่อข้อมูล (`PUT`, `DELETE`) ทำให้ชุดข้อมูลทดสอบเปลี่ยนแปลงและไม่สามารถทำซ้ำในรอบถัดไปได้
+- **แนวทางแก้ไข:** มีฟังก์ชัน **Instant Reset Seed Data** สำหรับสร้างชุดข้อมูลจำลองตาม Schema เดิมกลับคืนได้ทันที พร้อมรองรับการ Import/Export ไฟล์ JSON เพื่อแบ่งปันชุดข้อมูลภายในทีม
 
 ---
 
-## 📡 API Usage Guide
+## 4. API Usage Guide
 
-### 1. ดึงข้อมูลพร้อมการแบ่งหน้าและการค้นหา (Search & Pagination)
+### 4.1 การดึงข้อมูลพร้อมการแบ่งหน้าและการค้นหา (Pagination & Search)
 ```bash
 curl -X GET "https://mock-api-server-drab.vercel.app/mock/users?page=1&limit=5&search=alex"
 ```
 
-### 2. จำลองข้อผิดพลาด HTTP 500 หรือ 401 (Fault Injection)
+### 4.2 การจำลองข้อผิดพลาด (Per-Request Fault Injection)
 ```bash
-# สั่งผ่าน Query Parameter
+# ระบุผ่าน Query Parameter
 curl -X GET "https://mock-api-server-drab.vercel.app/mock/users?mock_status=500"
 
-# สั่งผ่าน Request Header
+# ระบุผ่าน HTTP Header
 curl -X GET "https://mock-api-server-drab.vercel.app/mock/users" -H "x-mock-status: 401"
 ```
 
-### 3. สร้างข้อมูลจำลองรายการใหม่ (POST)
+### 4.3 การสร้างข้อมูลจำลองรายการใหม่ (`POST`)
 ```bash
 curl -X POST "https://mock-api-server-drab.vercel.app/mock/users" \
   -H "Content-Type: application/json" \
@@ -164,47 +157,47 @@ curl -X POST "https://mock-api-server-drab.vercel.app/mock/users" \
   }'
 ```
 
-### 4. ลบข้อมูลจำลอง (DELETE)
+### 4.4 การลบข้อมูลจำลอง (`DELETE`)
 ```bash
 curl -X DELETE "https://mock-api-server-drab.vercel.app/mock/users/1"
 ```
 
 ---
 
-## 📂 โครงสร้างไดเรกทอรีโปรเจกต์ (Project Structure)
+## 5. โครงสร้างโปรเจกต์ (Project Structure)
 
-```plaintext
+```text
 Project-mock-api-server/
 ├── backend/
-│   ├── cmd/api/main.go            # Entrypoint ของแอปพลิเคชัน & ตั้งค่า CORS
+│   ├── cmd/api/main.go            # Entrypoint ของแอปพลิเคชันและการตั้งค่า CORS
 │   ├── internal/
-│   │   ├── config/                # เชื่อมต่อ Database & Auto-migration
-│   │   ├── handlers/              # Controllers สำหรับจัดการ Endpoints, Records และ Mock Engine
-│   │   ├── models/                # โครงสร้างฐานข้อมูล GORM (Endpoint, MockRecord)
-│   │   ├── routes/                # กำหนด Route APIs & Middleware
-│   │   └── services/              # ระบบ Faker Generator, Schema Sync และ Logic คิวรี JSONB
+│   │   ├── config/                # การเชื่อมต่อฐานข้อมูลและ Auto-migration
+│   │   ├── handlers/              # Controllers สำหรับ Endpoints, Records และ Mock Engine
+│   │   ├── models/                # โครงสร้างข้อมูล GORM (Endpoint, MockRecord)
+│   │   ├── routes/                # การกำหนด API Routes และ Middleware
+│   │   └── services/              # Faker Generator, Schema Sync และ JSONB Query Engine
 │   ├── go.mod                     # Go Dependencies
 │   └── .env.example               # ตัวอย่าง Environment Variables
 ├── frontend/
 │   ├── app.vue                    # Root Nuxt Component
-│   ├── pages/                     # หน้าระบบตามโครงสร้าง Nuxt ([id].vue, index.vue, new.vue)
+│   ├── pages/                     # หน้าเว็บหลัก ([id].vue, index.vue, new.vue)
 │   ├── components/                # UI Components (TestConsole, SchemaBuilder, DataTable)
-│   ├── nuxt.config.ts             # การตั้งค่า Nuxt, Tailwind & Modules
+│   ├── nuxt.config.ts             # การตั้งค่า Nuxt, TailwindCSS และ Modules
 │   └── package.json               # Frontend Dependencies & Scripts
-└── README.md                      # เอกสารคู่มือและสถาปัตยกรรมระบบ
+└── README.md                      # เอกสารสถาปัตยกรรมและคู่มือการใช้งาน
 ```
 
 ---
 
-## 👨‍💻 ผู้พัฒนา (Author)
+## 6. ผู้พัฒนา (Author)
 
-**Thanawat Cauynukul (Kan)**
+**Thanawat Cauynukul**
 - สถาบัน: มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี (KMUTT)
 - GitHub: [@thanawat-c](https://github.com/thanawat-c)
 - Email: [nong540413@gmail.com](mailto:nong540413@gmail.com)
 
 ---
 
-## 📄 License
+## 7. License
 
 This project is open-source software licensed under the [MIT License](LICENSE).
