@@ -35,6 +35,12 @@
 | **Live Mock Endpoint** | [https://mock-api-server-drab.vercel.app/mock/users](https://mock-api-server-drab.vercel.app/mock/users) | ตัวอย่าง REST Endpoint ที่รองรับ Pagination, Search และ Filtering |
 | **GitHub Repository** | [github.com/thanawat-c/mock-api-server](https://github.com/thanawat-c/mock-api-server) | ซอร์สโค้ดเต็ม (Go Gin Backend + Nuxt 4 Frontend) |
 
+### Interface Preview
+
+| Endpoints Dashboard | Endpoint Detail & Generated Records |
+| :---: | :---: |
+| <img src="./docs/dashboard.png" alt="Mock API Dashboard" width="100%" /> | <img src="./docs/endpoint-detail.png" alt="Endpoint Detail & Mock Records" width="100%" /> |
+
 ```text
 1. Create Endpoint           2. Configure Schema               3. Instant REST API
 ┌─────────────────────┐      ┌───────────────────────────┐     ┌───────────────────────────────────┐
